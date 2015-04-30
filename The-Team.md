@@ -1,5 +1,5 @@
 #Osoby zajmujące się aplikacją na iOS
-* Piotr Topolski
+* Piotr Tobolski
 * Łukasz Stocki
 * ... proszę się dopisać
 
