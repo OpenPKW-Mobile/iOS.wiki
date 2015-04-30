@@ -1,1 +1,3 @@
-Welcome to the iOS wiki!
+## Board na Trello:
+https://trello.com/b/lzuEMRP3/openpkw-ios
+
