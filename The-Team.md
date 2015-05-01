@@ -1,4 +1,4 @@
-###Osoby zajmujące się aplikacją na iOS
+###Osoby zajmujące się aplikacją na iOS  Konferencja Skype: OpenPKW iOS
 * Piotr Tobolski Skype: piotrtobolski
 * Łukasz Stocki  Skype: stocki.lukasz
 
@@ -6,7 +6,7 @@
 ###Osoby do kontaktu w sprawie API
 * Ustalić
 
-###Osoby do kontaktu w grupie Android
+###Osoby do kontaktu w grupie Android Konferencja Skype: OpenPKW Andorid
 * Bartłomiej Słowik   Skype: baslow
 * Konrad Stanik       Skype: konrad.stanik25
 * Kamil Kumczysz      Skype: kuczmysz
@@ -17,7 +17,7 @@
 * Mateusz Permanicki  Skype: mte.per
 
 
-###Osoby do kontaktu w grupie Windows Phone
+###Osoby do kontaktu w grupie Windows Phone Konferencja Skype: OpenPKW Windows Phone
 * Mariusz Wawreszczuk Skype: mwawresz
 * Dagna Szczepanska   Skype: slontrombalskiniezapominalski
 * Radek Majkowski     Skype: emron.pl
