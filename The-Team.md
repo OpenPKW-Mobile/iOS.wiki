@@ -11,3 +11,6 @@
 
 ##Osoby do kontaktu w grupie Windows Phone
 * ustalić
+
+##Osoby do kontaktu w sprawie UX aplikacji mobilnej
+* ustalić
