@@ -1,16 +1,26 @@
 ###Osoby zajmujące się aplikacją na iOS
-* Piotr Tobolski
-* Łukasz Stocki
-* ... proszę się dopisać
+* Piotr Tobolski Skype: piotrtobolski
+* Łukasz Stocki  Skype: stocki.lukasz
+
 
 ###Osoby do kontaktu w sprawie API
-* ustalić
+* Ustalić
 
 ###Osoby do kontaktu w grupie Android
-* ustalić
+* Bartłomiej Słowik   Skype: baslow
+* Konrad Stanik       Skype: konrad.stanik25
+* Kamil Kumczysz      Skype: kuczmysz
+* Marcin Sareło       Skype: sarelo33
+* Micha Urbaniak      Skype: michal_urbaniak_rr
+* Wojciech Radzioch   Skype: wojtek.radzioch 
+* Przemek Kisło       Skype:przemyslawlukasz
+* Mateusz Permanicki  Skype: mte.per
+
 
 ###Osoby do kontaktu w grupie Windows Phone
-* ustalić
+* Mariusz Wawreszczuk Skype: mwawresz
+* Dagna Szczepanska   Skype: slontrombalskiniezapominalski
+* Radek Majkowski     Skype: emron.pl
 
 ###Osoby do kontaktu w sprawie UX aplikacji mobilnej
-* ustalić
+* ustalić 
