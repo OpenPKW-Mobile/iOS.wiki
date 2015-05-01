@@ -1,8 +1,8 @@
 ###Analiza, Weryfikacja,  PR, Prawo ,Organizacja
 * Przemek_Jodkowski,         Skype: przemekjodkowski  (Analiza)
 * Robert_Postek,             Skype: live:robert_4934  (Analiza)
-* Slawek_Przetakiewicz,      Skype: damspietrasiewicz (Analiza)
-* Marzena_Zasisnka-Igła,     Skype: damspietrasiewicz (PR)
+* Slawek_Pietrasiewicz,      Skype: damspietrasiewicz (Analiza)
+* Marzena_Zasinska-Igła,     Skype: damspietrasiewicz (PR)
 * Rafal_Malujda,             Skype: rafalmalujda      (Prawo)  
 * Rafal_Reguła,              Skype: rafal.regula      (Organizacja)
 
