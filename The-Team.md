@@ -1,36 +1,36 @@
-###Analiza, Weryfikacja, Organizacja , PR , Prawo
-* Przemek_J         Skype: przemekjodkowski  (Analiza)
-* Robert_P          Skype: live:robert_4934  (Analiza)
-* Slawek_P          Skype: damspietrasiewicz (Analiza)
-* Marzena_Z         Skype: damspietrasiewicz (PR)
-* Rafal_M           Skype: rafalmalujda      (Prawo)  
-* Rafal_R           Skype: rafal.regula      (Organizacja)
+###Analiza, Weryfikacja,  PR, Prawo ,Organizacja
+* Przemek_J ,         Skype: przemekjodkowski  (Analiza)
+* Robert_P  ,        Skype: live:robert_4934  (Analiza)
+* Slawek_P  ,        Skype: damspietrasiewicz (Analiza)
+* Marzena_Z ,        Skype: damspietrasiewicz (PR)
+* Rafal_M   ,        Skype: rafalmalujda      (Prawo)  
+* Rafal_R   ,        Skype: rafal.regula      (Organizacja)
 
 
 
 ###Osoby zajmujące się aplikacją iOS Konferencja Skype: OpenPKW iOS
-* Piotr Tobolski Skype: piotrtobolski
-* Łukasz Stocki  Skype: stocki.lukasz
+* Piotr Tobolski , Skype: piotrtobolski
+* Łukasz Stocki  , Skype: stocki.lukasz
 
 
 ###Osoby do kontaktu w sprawie API
 * Ustalić
 
 ###Osoby do kontaktu w grupie Android Konferencja Skype: OpenPKW Andorid
-* Bartłomiej Słowik   Skype: baslow
-* Konrad Stanik       Skype: konrad.stanik25
-* Kamil Kumczysz      Skype: kuczmysz
-* Marcin Sareło       Skype: sarelo33
-* Micha Urbaniak      Skype: michal_urbaniak_rr
-* Wojciech Radzioch   Skype: wojtek.radzioch 
-* Przemek Kisło       Skype:przemyslawlukasz
-* Mateusz Permanicki  Skype: mte.per
+* Bartłomiej Słowik ,   Skype: baslow
+* Konrad Stanik     ,  Skype: konrad.stanik25
+* Kamil Kumczysz    ,  Skype: kuczmysz
+* Marcin Sareło     ,  Skype: sarelo33
+* Micha Urbaniak    ,  Skype: michal_urbaniak_rr
+* Wojciech Radzioch ,  Skype: wojtek.radzioch 
+* Przemek Kisło     ,  Skype:przemyslawlukasz
+* Mateusz Permanicki,  Skype: mte.per
 
 
 ###Osoby do kontaktu w grupie Windows Phone Konferencja Skype: OpenPKW Windows Phone
-* Mariusz Wawreszczuk Skype: mwawresz
-* Dagna Szczepanska   Skype: slontrombalskiniezapominalski
-* Radek Majkowski     Skype: emron.pl
+* Mariusz Wawreszczuk, Skype: mwawresz
+* Dagna Szczepanska  , Skype: slontrombalskiniezapominalski
+* Radek Majkowski    , Skype: emron.pl
 
 
 ###Osoby do kontaktu w sprawie UX aplikacji mobilnej
