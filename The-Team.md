@@ -2,7 +2,7 @@
 * Przemek_Jodkowski,         Skype: przemekjodkowski  (Analiza)
 * Robert_Postek,             Skype: live:robert_4934  (Analiza)
 * Slawek_Pietrasiewicz,      Skype: damspietrasiewicz (Analiza)
-* Marzena_Zasinska-Igła,     Skype: damspietrasiewicz (PR)
+* Marzena_Zasinska-Igła,     Skype: marzena.zasinska (PR)
 * Rafal_Malujda,             Skype: rafalmalujda      (Prawo)  
 * Rafal_Reguła,              Skype: rafal.regula      (Organizacja)
 
@@ -38,4 +38,5 @@
 
 
  
+
 
