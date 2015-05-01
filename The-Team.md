@@ -1,3 +1,13 @@
+###Analiza, Weryfikacja, Organizacja , PR , Prawo
+* Przemek_J         Skype: przemekjodkowski  (Analiza)
+* Robert_P          Skype: live:robert_4934  (Analiza)
+* Slawek_P          Skype: damspietrasiewicz (Analiza)
+* Marzena_Z         Skype: damspietrasiewicz (PR)
+* Rafal_M           Skype: rafalmalujda      (Prawo)  
+* Rafal_R           Skype: rafal.regula      (Organizacja)
+
+
+
 ###Osoby zajmujące się aplikacją iOS Konferencja Skype: OpenPKW iOS
 * Piotr Tobolski Skype: piotrtobolski
 * Łukasz Stocki  Skype: stocki.lukasz
@@ -27,11 +37,5 @@
 * ustalić 
 
 
-###Analiza, Weryfikacja, Organizacja , PR , Prawo
-* Przemek_J         Skype: przemekjodkowski  (Analiza)
-* Robert_P          Skype: live:robert_4934  (Analiza)
-* Slawek_P          Skype: damspietrasiewicz (Analiza)
-* Marzena_Z         Skype: damspietrasiewicz (PR)
-* Rafal_M           Skype: rafalmalujda      (Prawo)  
-* Rafal_R           Skype: rafal.regula      (Organizacja) 
+ 
 
