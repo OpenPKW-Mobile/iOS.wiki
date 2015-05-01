@@ -1,4 +1,4 @@
-###Osoby zajmujące się aplikacją na iOS  Konferencja Skype: OpenPKW iOS
+###Osoby zajmujące się aplikacją iOS Konferencja Skype: OpenPKW iOS
 * Piotr Tobolski Skype: piotrtobolski
 * Łukasz Stocki  Skype: stocki.lukasz
 
