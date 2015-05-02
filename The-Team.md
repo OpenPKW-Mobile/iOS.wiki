@@ -10,10 +10,13 @@
 
 ###Osoby zajmujące się aplikacją iOS Konferencja Skype: OpenPKW iOS
 * Piotr Tobolski,    Skype: piotrtobolski
-* Łukasz Stocki ,    Skype: stocki.lukasz
+* Łukasz Stocki ,    Skype: stocki.lukasz 
 
 
 ###Osoby do kontaktu w sprawie API
+* Ustalić
+
+###Osoby do kontaktu w sprawie Testów
 * Ustalić
 
 ###Osoby do kontaktu w grupie Android Konferencja Skype: OpenPKW Andorid
