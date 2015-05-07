@@ -9,7 +9,7 @@
     * **Gdy Tester znajdzie bugi**: W komentarzu zostawia info o bugu (najlepiej tak jak jest to w templejcie do bugow) i przenosi task do kolumny "In Progress:". Jezeli jest kilka to zostawia kilka komentarzy zgodnych z templatka ;)
 
 ###Workflow do zgloszonych bledow
-* Gdy zostanie zgloszony blad przez Testera lub innego czlonka zespolu nalezy zrobic nowy task kopiujac template do bugow i uzupelniajac kopie.
+* Gdy zostanie zgloszony blad przez Testera (nie wynikajacy z testowania historyjki tylko np z testow integracyjnych etc.) lub innego czlonka zespolu nalezy zrobic nowy task kopiujac template do bugow i uzupelniajac kopie.
 * Osoba zglaszajaca dodaje siebie jako mebera.
 * Task pozostaje w kolumnie "Bugs:" i jest gotowy do wziecia przez developera
 * Dalej postepujemy jak z kazdym innym taskiem
