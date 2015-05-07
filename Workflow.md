@@ -1,0 +1,1 @@
+Tu bedzie opisany workflow na Trello
