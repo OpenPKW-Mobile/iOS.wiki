@@ -6,7 +6,7 @@
 * Po uzyskaniu 2ch approveow (commentarz :thumbsup:) wlasciciel taska przenosi go do kolumny "Testing"
 * Tester gdy testuje task dodaje mu labelke "In Testing" 
     * **Gdy nie ma bugow**: Tester przenosi task do kolumny "To Merge" nastepnie developer robi pull requesta do developa. Jezli sa konflikty i musi zmienic kod to przechodzi caly proces -> code review -> testy -> etc
-    * **Gdy Tester znajdzie bugi**: W komentarzu zostawia info o bugu (najlepiej tak jak jest to w templejcie do bugow) i przenosi task do kolumny "In Progress:"
+    * **Gdy Tester znajdzie bugi**: W komentarzu zostawia info o bugu (najlepiej tak jak jest to w templejcie do bugow) i przenosi task do kolumny "In Progress:". Jezeli jest kilka to zostawia kilka komentarzy zgodnych z templatka ;)
 
 ###Workflow do zgloszonych bledow
 * Gdy zostanie zgloszony blad przez Testera lub innego czlonka zespolu nalezy zrobic nowy task kopiujac template do bugow i uzupelniajac kopie.
