@@ -9,3 +9,6 @@ https://drive.google.com/folderview?id=0B5BskcsjfoZNfjlZc3d2Rm9Bb00zampiZnNzT1Zx
 
 ##Dokumentacja API
 https://github.com/mmarzec/OPW-backend-JavaEE/blob/master/opw/doc/rest-api.md
+
+##User stories
+https://github.com/OpenPKW-Mobile/O_Projekcie/blob/master/User%20Stories.md
