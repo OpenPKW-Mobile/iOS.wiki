@@ -18,3 +18,6 @@ https://drive.google.com/folderview?id=0B5BskcsjfoZNflBkVVowYjNTRmpNT3p4RzlMcDhy
 
 ##Przykladowy protokol
 http://dobromir.openpkw.pl
+
+##Google Analitics
+https://github.com/OpenPKW-Mobile/O_Projekcie/wiki/Google-Analitics
