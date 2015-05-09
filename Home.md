@@ -5,7 +5,9 @@ https://trello.com/b/lzuEMRP3/openpkw-ios
 https://github.com/OpenPKW-Mobile/iOS/wiki/Workflow
 
 ##Paper browser
-https://drive.google.com/folderview?id=0B5BskcsjfoZNfjlZc3d2Rm9Bb00zampiZnNzT1ZxaUtvOVJqdm8xU1ZhLVNrMHRaUEU5clU&usp=drive_web&tid=0B5BskcsjfoZNflBkVVowYjNTRmpNT3p4RzlMcDhyX29BZFpONWhXLTV3eFFpNFpIV0M0MjQ
+https://www.draw.io/?url=https%3A%2F%2Fraw.githubusercontent.com%2FOpenPKW-mobile%2FO_Projekcie%2Fmaster%2FPaper%2520Browser%2FPaperBrowser_09_05_15.xml
+
+Jak by nie dzialalo to na Google Drive jest (powinna byc) kopia.
 
 ##Dokumentacja API
 https://github.com/mmarzec/OPW-backend-JavaEE/blob/master/opw/doc/rest-api.md
