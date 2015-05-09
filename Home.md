@@ -13,5 +13,8 @@ https://github.com/mmarzec/OPW-backend-JavaEE/blob/master/opw/doc/rest-api.md
 ##User stories
 https://github.com/OpenPKW-Mobile/O_Projekcie/blob/master/User%20Stories.md
 
-## GDrive
+##GDrive
 https://drive.google.com/folderview?id=0B5BskcsjfoZNflBkVVowYjNTRmpNT3p4RzlMcDhyX29BZFpONWhXLTV3eFFpNFpIV0M0MjQ&usp=drive_web
+
+##Przykladowy protokol
+http://dobromir.openpkw.pl
