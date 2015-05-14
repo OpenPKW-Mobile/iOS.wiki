@@ -12,7 +12,7 @@ Jak by nie dzialalo to na Google Drive jest (powinna byc) kopia.
 ##Dokumentacja API
 https://github.com/mmarzec/OPW-backend-JavaEE/blob/master/opw/doc/rest-api.md
 
-###Zglaszanie Issues
+#####Zglaszanie Issues Do REST API
 https://github.com/OtwartaPlatformaWyborcza/opw-ws-obwodowa
 
 ##User stories
