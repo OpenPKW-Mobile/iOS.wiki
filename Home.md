@@ -12,6 +12,9 @@ Jak by nie dzialalo to na Google Drive jest (powinna byc) kopia.
 ##Dokumentacja API
 https://github.com/mmarzec/OPW-backend-JavaEE/blob/master/opw/doc/rest-api.md
 
+###Zglaszanie Issues
+https://github.com/OtwartaPlatformaWyborcza/opw-ws-obwodowa
+
 ##User stories
 https://github.com/OpenPKW-Mobile/O_Projekcie/blob/master/User%20Stories.md
 
